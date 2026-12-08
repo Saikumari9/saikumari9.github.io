@@ -1,0 +1,10 @@
+# Ignore legacy unused files and draft portraits locally
+flux-lines.js
+script.js
+assets/hero.jpg
+assets/sai-portrait.webp
+assets/sai-portrait-hd.jpg
+assets/sai-portrait-subtle.jpg
+assets/sai-portrait-new.jpg
+.DS_Store
+Thumbs.db

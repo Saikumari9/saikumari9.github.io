@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Kumari Pilli — Software Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Sai Kumari Pilli — Software Developer (Programmer Analyst) at Cognizant on the Google client team. Python/Flask REST APIs, Borg/GCP production systems, and AI/prompt engineering."
+  />
+  <meta name="theme-color" content="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 3D Contour Tide Ocean Background -->
+  <canvas id="bg-mesh-canvas" class="bg-mesh-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal Developer Command Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#hero" aria-label="Sai Kumari Pilli — Home">
+        <span class="brand-glyph" aria-hidden="true">&gt;_</span>
+        <span class="brand-copy">
+          <strong>Sai Kumari Pilli</strong>
+          <small>Software Developer</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#hero" class="is-active">Overview</a>
+        <a href="#systems-3d">3D Systems</a>
+        <a href="#api-console">API &amp; Logs</a>
+        <a href="#work">Work</a>
+        <a href="#stack">3D Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <span class="live-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          Cognizant · Google Client
+        </span>
+        <button id="print-btn" class="header-print-btn" type="button" title="Print or Save as PDF">Save PDF</button>
+        <a class="header-cta" href="#contact">Get in Touch</a>
+        <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#hero">Overview</a>
+      <a href="#systems-3d">3D Systems</a>
+      <a href="#api-console">API &amp; Logs</a>
+      <a href="#work">Work</a>
+      <a href="#stack">3D Stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO + 3D SPATIAL HALF-PORTRAIT STAGE -->
+    <section id="hero" class="hero-section">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <div class="hero-chip-row">
+            <span class="chip-emerald">
+              <span class="live-dot" aria-hidden="true"></span>
+              Software Developer · Programmer Analyst
+            </span>
+            <span class="chip-slate">Hyderabad, India · Jul 2025 – Present</span>
+          </div>
+
+          <h1 class="hero-title">
+            Engineering reliable<br />
+            <span class="accent-gradient">software &amp; backends</span><br />
+            built for production.
+          </h1>
+
+          <p class="hero-summary">
+            I’m <strong>Sai Kumari Pilli</strong>, a Software Developer at Cognizant supporting a
+            Google client team. I build Python &amp; Flask REST APIs, run containerized services on
+            <strong>GCP and Borg (Kubernetes-equivalent orchestration)</strong>, debug production
+            incidents via logs, and apply <strong>AI &amp; prompt engineering</strong> across workflows.
+          </p>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong id="exp-years-val">1.4+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div class="metric-item">
+              <strong>02</strong>
+              <span>Prod Backends Owned</span>
+            </div>
+            <div class="metric-item">
+              <strong>4+</strong>
+              <span>Frontend UIs Served</span>
+            </div>
+            <div class="metric-item">
+              <strong>9.3</strong>
+              <span>B.Tech CSE CGPA</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="#systems-3d">Explore 3D Systems ↓</a>
+            <a class="btn-secondary" href="#api-console">Inspect API &amp; Logs</a>
+            <a class="btn-ghost" href="#contact">Contact Me ↗</a>
+          </div>
+        </div>
+
+        <!-- Right: Clear Half-Portrait inside Interactive 3D Depth Stage -->
+        <div class="hero-portrait-col">
+          <div id="portrait-3d-scene" class="portrait-3d-scene">
+            <!-- Background 3D orbital glow plane (Z = -40px) -->
+            <div class="portrait-depth-ring" aria-hidden="true"></div>
+
+            <!-- Main 3D glass card holding clear half-portrait -->
+            <div id="portrait-3d-card" class="portrait-3d-card">
+              <div class="portrait-glass-sheen" aria-hidden="true"></div>
+              <div class="portrait-crop-frame">
+                <img
+                  src="assets/sai-portrait-black.jpg"
+                  alt="Sai Kumari Pilli — Software Developer"
+                  class="portrait-half-img"
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="portrait-caption-bar">
+                <div>
+                  <strong>Sai Kumari Pilli</strong>
+                  <span>Software Developer</span>
+                </div>
+                <span class="caption-status">PROD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE 3D DISTRIBUTED SYSTEMS TOPOLOGY -->
+    <section id="systems-3d" class="section">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">01 / LIVE 3D BACKEND PIPELINE</span>
+            <h2>Production Backends in 3D</h2>
+          </div>
+          <p class="section-lead">
+            Explore the request flows and infrastructure layers behind the two confidential Google-client tools I own in production. Orbit in 3D, trigger request bursts, or simulate an anomaly triage.
+          </p>
+        </div>
+
+        <div class="sys-switcher" role="tablist" aria-label="Production backend selector">
+          <button class="sys-tab is-active" type="button" data-sys="video" role="tab" aria-selected="true">
+            01 · Video Recording Backend (Container Cluster + Distributed Object Storage)
+          </button>
+          <button class="sys-tab" type="button" data-sys="scraper" role="tab" aria-selected="false">
+            02 · Web Scraping Backend (GCP + ~4 UI Consumers)
+          </button>
+        </div>
+
+        <div class="systems-workspace">
+          <div class="systems-canvas-wrap">
+            <canvas id="systems-3d-canvas" class="systems-3d-canvas" aria-label="Interactive 3D backend service topology"></canvas>
+
+            <div class="canvas-top-bar">
+              <div class="layer-pills" role="group" aria-label="Highlight system layer">
+                <button class="layer-pill is-active" type="button" data-layer="all">Full Mesh</button>
+                <button class="layer-pill" type="button" data-layer="api">API Layer</button>
+                <button class="layer-pill" type="button" data-layer="storage">Storage / Parser</button>
+                <button class="layer-pill" type="button" data-layer="ops">Infra &amp; Ops</button>
+              </div>
+              <div class="canvas-util-btns">
+                <button id="sys-orbit-btn" class="util-btn is-active" type="button">Auto-Orbit</button>
+                <button id="sys-reset-btn" class="util-btn" type="button">Reset View</button>
+              </div>
+            </div>
+
+            <div class="canvas-bottom-bar">
+              <button id="sim-burst-btn" class="sim-btn is-emerald" type="button">⚡ Send Request Burst</button>
+              <button id="sim-anomaly-btn" class="sim-btn is-amber" type="button">🔍 Simulate Anomaly Triage</button>
+            </div>
+          </div>
+
+          <aside class="terminal-panel" aria-label="Simulated system telemetry logs">
+            <div class="terminal-head">
+              <div class="term-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span>runtime_stream.log</span>
+              <span class="term-badge">LIVE</span>
+            </div>
+            <div id="sys-log-output" class="terminal-body"></div>
+            <div class="terminal-foot">
+              <span>Drag 3D viewport to orbit · Click simulate to inspect packet flow</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE API & LOG DIAGNOSTICS PLAYGROUND -->
+    <section id="api-console" class="section">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">02 / ENGINEERING PLAYGROUND</span>
+            <h2>API Contracts &amp; Release Diagnostics</h2>
+          </div>
+          <p class="section-lead">
+            Representative anonymized workflows showing how I structure REST endpoints, BeautifulSoup/Regex extraction, and automated CI/CD release verification.
+          </p>
+        </div>
+
+        <div class="console-card">
+          <div class="console-tabs" role="tablist" aria-label="Engineering workflow tabs">
+            <button class="console-tab is-active" type="button" data-tab="scraper-api">GET /api/v1/business-records</button>
+            <button class="console-tab" type="button" data-tab="video-api">POST /api/v1/recordings/chunk</button>
+            <button class="console-tab" type="button" data-tab="release-ops">$ ./verify_release.sh</button>
+          </div>
+
+          <div class="console-split">
+            <div class="console-pane">
+              <div class="pane-head">
+                <span id="console-req-label">REQUEST / PIPELINE DEFINITION</span>
+                <button id="run-sim-btn" class="run-btn" type="button">Run Simulation ▶</button>
+              </div>
+              <pre id="console-input-code" class="code-block"></pre>
+            </div>
+            <div class="console-pane">
+              <div class="pane-head">
+                <span>EXECUTION RESPONSE / LOG OUTPUT</span>
+                <span id="console-status-chip" class="chip-emerald">200 OK · Ready</span>
+              </div>
+              <pre id="console-output-code" class="code-block"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRODUCTION CASE STUDIES & ACADEMIC WORK -->
+    <section id="work" class="section">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">03 / CASE STUDIES &amp; PROJECTS</span>
+            <h2>Production Systems &amp; Engineering Work</h2>
+          </div>
+          <p class="section-lead">
+            Drag or flip through this interactive case-study book. Confidential client work is framed by system design without exposing private code; internship and B.Tech ML projects follow cleanly.
+          </p>
+        </div>
+
+        <div class="work-toolbar">
+          <div class="work-filters" role="group" aria-label="Filter projects">
+            <button class="work-filter is-active" type="button" data-filter="all">All (8)</button>
+            <button class="work-filter" type="button" data-filter="production">Production Systems</button>
+            <button class="work-filter" type="button" data-filter="internship">Internship</button>
+            <button class="work-filter" type="button" data-filter="academic">ML &amp; Academic</button>
+          </div>
+          <input id="work-search" class="work-search" type="search" placeholder="Search Python, Flask, Borg, GCP, ML..." aria-label="Search work" />
+        </div>
+
+        <div id="work-book" class="work-book"></div>
+        <div id="work-grid" class="work-grid work-print-only"></div>
+      </div>
+    </section>
+
+    <!-- 5. 3D INTERACTIVE TECH STACK SPHERE + CAPABILITY MATRIX -->
+    <section id="stack" class="section">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">04 / TECHNICAL TOOLKIT</span>
+            <h2>3D Stack Constellation &amp; Capabilities</h2>
+          </div>
+          <p class="section-lead">
+            Drag the 3D skill sphere or hover any engineering domain card to highlight the corresponding technologies.
+          </p>
+        </div>
+
+        <div class="stack-layout">
+          <div class="sphere-box">
+            <canvas id="stack-sphere-canvas" class="stack-sphere-canvas" aria-label="Interactive 3D technical stack sphere"></canvas>
+            <span class="sphere-caption">Drag to rotate 3D constellation</span>
+          </div>
+
+          <div id="domain-grid" class="domain-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SCROLL PORTAL: DELIVERY, EXPERIENCE TIMELINE, TRACK RECORD & EDUCATION -->
+    <section id="experience" class="section exp-portal-section">
+      <div id="exp-portal-track" class="portal-track">
+        <div id="exp-portal-sticky" class="portal-sticky">
+          <div class="shell portal-shell">
+            <div class="section-head portal-head">
+              <div>
+                <span class="section-tag">05 / DELIVERY &amp; TRACK RECORD</span>
+                <h2>Cross-Functional Delivery &amp; Experience Timeline</h2>
+              </div>
+              <div class="portal-meta">
+                <span id="portal-counter" class="portal-counter">01 / 05</span>
+                <span class="portal-scroll-cue">Scroll to dive through frames ↓</span>
+              </div>
+            </div>
+
+            <div class="portal-controls-row">
+              <div id="portal-nav" class="portal-nav" role="tablist" aria-label="Experience timeline frames">
+                <button class="portal-pill is-active" type="button" data-portal-idx="0">01 · Delivery Process</button>
+                <button class="portal-pill" type="button" data-portal-idx="1">02 · Programmer Analyst</button>
+                <button class="portal-pill" type="button" data-portal-idx="2">03 · Trainee</button>
+                <button class="portal-pill" type="button" data-portal-idx="3">04 · Java Intern</button>
+                <button class="portal-pill" type="button" data-portal-idx="4">05 · Recognition &amp; Edu</button>
+              </div>
+              <div class="portal-progress-track" aria-hidden="true">
+                <div id="portal-progress-fill" class="portal-progress-fill"></div>
+              </div>
+            </div>
+
+            <div id="exp-portal-viewport" class="portal-viewport">
+              <!-- Frame 01: 4-Step Cross-Functional Delivery -->
+              <article class="portal-frame" data-portal-accent="cyan">
+                <div class="portal-frame-head">
+                  <span class="chip-cyan">FRAME 01 · DELIVERY PROCESS</span>
+                  <span class="portal-sub">End-to-End Engineering Ownership</span>
+                </div>
+                <div class="portal-delivery-grid">
+                  <div class="delivery-step">
+                    <span>01</span>
+                    <h3>Understand Requirements</h3>
+                    <p>Clarify client goals, expected API behaviour, and edge cases across concurrent workflows.</p>
+                  </div>
+                  <div class="delivery-step">
+                    <span>02</span>
+                    <h3>Coordinate Teams</h3>
+                    <p>Align REST API contracts and dependencies with ~4 downstream frontend owners and partner teams.</p>
+                  </div>
+                  <div class="delivery-step">
+                    <span>03</span>
+                    <h3>Build &amp; Validate</h3>
+                    <p>Implement Python/Flask services, run Linux/shell test suites, and verify behaviour through logs.</p>
+                  </div>
+                  <div class="delivery-step">
+                    <span>04</span>
+                    <h3>Support Production</h3>
+                    <p>Commit via Piper (Git-eq), track bugs in Buganizer (Jira-eq), monitor anomalies, and keep releases stable.</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Frame 02: Current Role -->
+              <article class="portal-frame is-current" data-portal-accent="emerald">
+                <div class="portal-frame-head">
+                  <div class="tl-head">
+                    <span class="chip-emerald">24 Jul 2026 – Present</span>
+                    <span class="chip-cyan">Full-Time · Current Role</span>
+                  </div>
+                  <span class="portal-sub">FRAME 02 · EXPERIENCE TIMELINE</span>
+                </div>
+                <h3 class="portal-role-title">Software Developer (Programmer Analyst)</h3>
+                <p class="tl-org">Cognizant — Google Client Team · Hyderabad, India</p>
+                <ul class="portal-role-list">
+                  <li>Own and maintain Python/Flask backends for internal Chrome extensions deployed on GCP and Borg (Kubernetes-equivalent cluster orchestration).</li>
+                  <li>Design REST API contracts, track issues in Buganizer (Jira-equivalent), and resolve live production incidents via log analysis and anomaly detection.</li>
+                  <li>Use Piper (Git-equivalent version control) and Cider (Cloud IDE), run Linux/shell release checks, and evaluate LLM/AI agent automation.</li>
+                </ul>
+              </article>
+
+              <!-- Frame 03: Programmer Analyst Trainee -->
+              <article class="portal-frame" data-portal-accent="cyan">
+                <div class="portal-frame-head">
+                  <div class="tl-head">
+                    <span class="chip-slate">24 Jul 2025 – 23 Jul 2026</span>
+                    <span class="chip-slate">Full-Time</span>
+                  </div>
+                  <span class="portal-sub">FRAME 03 · EXPERIENCE TIMELINE</span>
+                </div>
+                <h3 class="portal-role-title">Programmer Analyst Trainee</h3>
+                <p class="tl-org">Cognizant — Google Client Team · Hyderabad, India</p>
+                <ul class="portal-role-list">
+                  <li>Built the Video Recording Tool backend from inception with distributed object storage (CNS/Colossus — S3/GCS-equivalent), internal service APIs, and anomaly detection.</li>
+                  <li>Assumed zero-downtime backend ownership of the Web Scraping Tool serving ~4 downstream frontend tools via Flask REST APIs on GCP.</li>
+                </ul>
+              </article>
+
+              <!-- Frame 04: Java Full Stack Intern -->
+              <article class="portal-frame" data-portal-accent="violet">
+                <div class="portal-frame-head">
+                  <div class="tl-head">
+                    <span class="chip-slate">61-Day Internship</span>
+                    <span class="chip-slate">Training</span>
+                  </div>
+                  <span class="portal-sub">FRAME 04 · TRAINING &amp; INTERNSHIP</span>
+                </div>
+                <h3 class="portal-role-title">Java Full Stack Intern</h3>
+                <p class="tl-org">Cognizant Training Program</p>
+                <ul class="portal-role-list">
+                  <li>Built a Hospital Management Appointment System with Java (Spring Boot), Angular, and MySQL.</li>
+                  <li>Designed relational schemas, optimised SQL queries, and tested REST APIs for booking, billing, and staff workflows.</li>
+                </ul>
+              </article>
+
+              <!-- Frame 05: Track Record, Education & Languages -->
+              <article class="portal-frame" data-portal-accent="emerald">
+                <div class="portal-frame-head">
+                  <span class="chip-emerald">FRAME 05 · RECOGNITION, EDUCATION &amp; LANGUAGES</span>
+                  <span class="portal-sub">9.3 B.Tech CSE CGPA</span>
+                </div>
+                <div class="portal-track-grid">
+                  <div class="rec-list">
+                    <div class="rec-card">
+                      <strong>5-Star Performance Rating &amp; 1-Year Promotion</strong>
+                      <span>Promoted to Programmer Analyst within one year for consistent backend delivery at Cognizant.</span>
+                    </div>
+                    <div class="rec-card">
+                      <strong>Ahead-of-Schedule Major Enhancement</strong>
+                      <span>Delivered a major feature within two months of joining the project with client recognition.</span>
+                    </div>
+                    <div class="rec-card">
+                      <strong>Zero-Escalation Chrome Web Store Launch</strong>
+                      <span>Contributed to releasing an internal Chrome Web Store tool with zero post-launch issues.</span>
+                    </div>
+                    <div class="rec-card">
+                      <strong>MachineHack Week 13 — Rank 26</strong>
+                      <span>Audio Samples Classification challenge using MFCC features and ML/deep learning models.</span>
+                    </div>
+                  </div>
+                  <div class="portal-edu-col">
+                    <div class="edu-card">
+                      <div>
+                        <span class="chip-slate">2021 — 2025</span>
+                        <h4>B.Tech · Computer Science</h4>
+                        <p>Sri Venkateswara College of Engineering, Tirupati</p>
+                      </div>
+                      <div class="edu-score">
+                        <strong>9.3</strong>
+                        <span>CGPA</span>
+                      </div>
+                    </div>
+                    <div class="lang-grid">
+                      <div class="lang-card">
+                        <strong>English</strong>
+                        <span>Professional Working Proficiency</span>
+                      </div>
+                      <div class="lang-card">
+                        <strong>Telugu</strong>
+                        <span>Native / Fluent</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Print Fallback for Save PDF -->
+      <div class="shell exp-print-only">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">05 / DELIVERY &amp; TRACK RECORD</span>
+            <h2>Cross-Functional Delivery &amp; Experience Timeline</h2>
+          </div>
+        </div>
+        <div class="exp-rec-grid">
+          <div class="timeline-col">
+            <h3 class="sub-heading">EXPERIENCE TIMELINE</h3>
+            <article class="timeline-card is-current">
+              <div class="tl-head">
+                <span class="chip-emerald">24 Jul 2026 – Present</span>
+                <span class="chip-cyan">Full-Time</span>
+              </div>
+              <h4>Software Developer (Programmer Analyst)</h4>
+              <p class="tl-org">Cognizant — Google Client Team · Hyderabad, India</p>
+              <ul>
+                <li>Own and maintain Python/Flask backends for internal Chrome extensions deployed on GCP and Borg (Kubernetes-equivalent cluster orchestration).</li>
+                <li>Design REST API contracts, track issues in Buganizer (Jira-equivalent), and resolve live production incidents via log analysis and anomaly detection.</li>
+                <li>Use Piper (Git-equivalent VCS) and Cider (Cloud IDE), run Linux/shell release checks, and evaluate LLM/AI agent automation.</li>
+              </ul>
+            </article>
+            <article class="timeline-card">
+              <div class="tl-head">
+                <span class="chip-slate">24 Jul 2025 – 23 Jul 2026</span>
+                <span class="chip-slate">Full-Time</span>
+              </div>
+              <h4>Programmer Analyst Trainee</h4>
+              <p class="tl-org">Cognizant — Google Client Team · Hyderabad, India</p>
+              <ul>
+                <li>Built the Video Recording Tool backend from inception with distributed object storage (CNS/Colossus), internal service APIs, and anomaly detection.</li>
+                <li>Assumed zero-downtime backend ownership of the Web Scraping Tool serving ~4 downstream frontend tools via Flask REST APIs on GCP.</li>
+              </ul>
+            </article>
+            <article class="timeline-card">
+              <div class="tl-head">
+                <span class="chip-slate">61-Day Internship</span>
+              </div>
+              <h4>Java Full Stack Intern</h4>
+              <p class="tl-org">Cognizant Training Program</p>
+              <ul>
+                <li>Built a Hospital Management Appointment System with Java (Spring Boot), Angular, and MySQL.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="rec-col">
+            <h3 class="sub-heading">EDUCATION &amp; RECOGNITION</h3>
+            <div class="edu-card">
+              <div>
+                <span class="chip-slate">2021 — 2025</span>
+                <h4>B.Tech · Computer Science</h4>
+                <p>Sri Venkateswara College of Engineering, Tirupati</p>
+              </div>
+              <div class="edu-score">
+                <strong>9.3</strong>
+                <span>CGPA</span>
+              </div>
+            </div>
+            <div class="rec-list">
+              <div class="rec-card">
+                <strong>5-Star Performance Rating &amp; 1-Year Promotion</strong>
+                <span>Promoted to Programmer Analyst within one year for consistent backend delivery at Cognizant.</span>
+              </div>
+              <div class="rec-card">
+                <strong>Ahead-of-Schedule Major Enhancement</strong>
+                <span>Delivered a major feature within two months of joining the project with client recognition.</span>
+              </div>
+              <div class="rec-card">
+                <strong>Zero-Escalation Chrome Web Store Launch</strong>
+                <span>Contributed to releasing an internal Chrome Web Store tool with zero post-launch issues.</span>
+              </div>
+              <div class="rec-card">
+                <strong>MachineHack Week 13 — Rank 26</strong>
+                <span>Audio Samples Classification challenge using MFCC features and ML/deep learning models.</span>
+              </div>
+            </div>
+            <div class="lang-grid">
+              <div class="lang-card">
+                <strong>English</strong>
+                <span>Professional Working Proficiency</span>
+              </div>
+              <div class="lang-card">
+                <strong>Telugu</strong>
+                <span>Native / Fluent</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT (Lightweight & Compact) -->
+    <section id="contact" class="section contact-section">
+      <div class="shell">
+        <div class="contact-panel">
+          <div class="contact-info">
+            <span class="section-tag">06 / CONTACT</span>
+            <h2>Let’s connect.</h2>
+            <p>Open to Software Development roles · Hyderabad, India</p>
+
+            <div class="contact-links">
+              <div class="contact-pill">
+                <a href="mailto:saikumaripilli10@gmail.com">saikumaripilli10@gmail.com</a>
+                <button id="copy-email-btn" class="copy-btn" type="button">Copy</button>
+              </div>
+              <a class="contact-pill is-hoverable" href="https://www.linkedin.com/in/sai-kumari-pilli" target="_blank" rel="noopener noreferrer">
+                <span>linkedin.com/in/sai-kumari-pilli</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <div class="contact-form-row">
+              <input id="c-name" type="text" required placeholder="Your name" aria-label="Your Name" />
+              <input id="c-subject" type="text" required placeholder="Subject (e.g. Software Developer Role)" aria-label="Subject" />
+            </div>
+            <textarea id="c-body" rows="2" required placeholder="Short message..." aria-label="Message"></textarea>
+            <div class="contact-form-foot">
+              <p id="form-feedback" class="copy-status" role="status" aria-live="polite"></p>
+              <button class="btn-primary btn-sm" type="submit">Send Email →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong>Sai Kumari Pilli</strong>
+        <span> · Software Developer · Hyderabad, India</span>
+      </div>
+      <div class="footer-right">
+        <span>© <span id="footer-year">2026</span> Sai Kumari Pilli</span>
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="detail-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span id="modal-tag" class="section-tag">CASE STUDY</span>
+          <h3 id="modal-heading">Project</h3>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
